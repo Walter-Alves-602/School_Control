@@ -19,7 +19,7 @@ CCI/
 ├── ssh_manager.py          # Conexões e comandos SSH
 ├── power_manager.py        # Wake-on-LAN e gerenciamento de energia
 ├── admin_tasks.py          # Tarefas administrativas por sala (desligar, reiniciar, etc)
-├── computadores.csv        # Inventário de computadores (MAC, IP, Sala)
+├── computadores.example.csv # Modelo do inventário (MAC, IP, Sala); o real não é versionado
 ├── main.py                 # Interface de linha de comando
 ├── api.py                  # API FastAPI (usada pela interface web)
 ├── auth/                   # Autenticação e usuários (SQLite)
@@ -80,6 +80,7 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env   # e edite com os dados da sua escola
+cp computadores.example.csv computadores.csv   # e preencha com o inventário real
 ```
 
 ## 👤 Usuários e autenticação

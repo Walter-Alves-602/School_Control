@@ -1,5 +1,8 @@
 .env
 *.db
+
+# Inventário real da rede (use computadores.example.csv como modelo)
+computadores.csv
 __pycache__/
 *.pyc
 .venv/
